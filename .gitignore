@@ -1,0 +1,6 @@
+__pycache__
+build
+dist
+tran.py
+adb.exe
+AdbWinApi.dll
